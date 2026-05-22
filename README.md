@@ -1,4 +1,4 @@
-# Hi 👋, I'm Hi, I'm Hoàng Dũng
+# Hi 👋, I'm Hoàng Dũng
 
 ### Embedded Systems & IoT Engineer/ Full Stack Developer/Business analysis
 
